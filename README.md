@@ -1,15 +1,6 @@
 # Customer Churn & Retention Analytics
 
-
-<p align="center">
-  <img src="assets/project-overview.svg" alt="customer churn retention analysis project overview" width="100%">
-</p>
-
-
-<p align="center">
-  <img src="assets/project-overview.svg" alt="customer churn retention analysis project overview" width="100%">
-</p>
-
+![customer churn retention analysis project overview](https://raw.githubusercontent.com/chaituuu007/customer-churn-retention-analysis/main/assets/project-overview.svg)
 A Python-based exploratory analytics project examining customer churn, retention, recurring revenue and customer lifetime value (CLV).
 
 ## Business questions
