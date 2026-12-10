@@ -1,0 +1,12 @@
+name: Report artifact validation
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  validate-report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: test -s Customer_Churn_Analytics_Report.pdf
+      - run: test -s README.md
